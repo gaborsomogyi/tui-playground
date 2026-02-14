@@ -1,0 +1,12 @@
+# Go
+bubbletea/bubbletea
+
+# Rust
+ratatui/target/
+
+# Python
+textual/__pycache__/
+textual/.venv/
+
+# Node
+ink/node_modules/
